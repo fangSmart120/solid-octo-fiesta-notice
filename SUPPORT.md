@@ -1,29 +1,29 @@
-# Support
+# Yu AI Music Support · 技术支持
 
-Claw (solid-octo-fiesta project) is currently in **closed testing (TestFlight)**.
+[English](#english) · [简体中文](#简体中文)
 
-## Get help / report a problem
+## English
 
-**Primary channel:** [Open an issue in this repository](../../issues)
+For help with Yu AI Music, [open an issue in our support repository](https://github.com/fangSmart120/solid-octo-fiesta-notice/issues). This is a public issue tracker.
 
-When reporting a problem, please include:
+When reporting a problem, include your app version, iPhone model, iOS version, and the steps that triggered the issue. Describe what you expected and what happened. If you include a screenshot, remove any personal information first. Use the in-app **Report an Issue** option to send diagnostic logs privately. Keep account details, health information, purchase receipts, and diagnostic logs out of public issues.
 
-- Device model and iOS version
-- App version/build number (visible in Settings → About)
-- What you were doing (e.g., "generating a 30-min running playlist")
-- What happened vs. what you expected
-- Screenshots or screen recordings, if applicable
+### Common questions
 
-## Common topics
-
-- **Playlist generation is slow or times out** — generation involves multiple AI calls; please include roughly how long you waited.
-- **Songs missing from Apple Music** — some generated songs may not exist in your regional Apple Music catalog; reporting examples helps us improve resolution.
-- **Privacy questions or deletion requests** — see [PRIVACY.md](PRIVACY.md); open an issue and we will respond.
-
-## Response expectations
-
-This is an indie project in active development. We read every issue and typically respond within a few days.
+- **A song is missing or won't play.** Apple Music catalogue availability varies by region. Check your Apple Music access and include the song title and artist in your report.
+- **A subscription didn't activate.** Open **Membership** in the app and tap **Restore Purchases**. You can also use the **Manage Subscription** option on that screen to check your subscription.
+- **Where can I read the privacy policy?** See the [Yu AI Music Privacy Policy](https://fangsmart120.github.io/solid-octo-fiesta-notice/PRIVACY.html).
 
 ---
 
-*For attribution and licensing questions, see [NOTICE.md](NOTICE.md).*
+## 简体中文
+
+如果 Yu AI Music 遇到问题，请在[支持仓库提交 Issue](https://github.com/fangSmart120/solid-octo-fiesta-notice/issues)。Issue 是公开的。
+
+反馈时请注明 App 版本、iPhone 型号、iOS 版本和复现步骤，并描述预期结果及实际情况。截图请先遮盖个人信息。需要提交诊断日志时，可使用 App 内的**上报错误**功能私下发送。请勿在公开 Issue 中发布账号信息、健康信息、购买收据或诊断日志。
+
+### 常见问题
+
+- **找不到歌曲，或歌曲无法播放。** Apple Music 曲库会随地区变化。请先检查 Apple Music 访问权限，反馈时可附上歌名和艺人名。
+- **购买后会员未生效。** 打开 App 的**会员**页面，点击**恢复购买**。也可以在同一页面通过**管理订阅**检查订阅状态。
+- **在哪里查看隐私政策？** 请参阅 [Yu AI Music 隐私政策](https://fangsmart120.github.io/solid-octo-fiesta-notice/PRIVACY.html)。
