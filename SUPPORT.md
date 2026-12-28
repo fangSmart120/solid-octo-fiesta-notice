@@ -4,7 +4,7 @@
 
 ## English
 
-For help with Yu AI Music, [open an issue in our support repository](https://github.com/fangSmart120/solid-octo-fiesta-notice/issues). This is a public issue tracker.
+For help with Yu AI Music, email [tzr0125@fangyubrain.com](mailto:tzr0125@fangyubrain.com). Use email for account, billing, or privacy requests. For general bugs and feature requests, you can also [open an issue in our public support repository](https://github.com/fangSmart120/solid-octo-fiesta-notice/issues).
 
 When reporting a problem, include your app version, iPhone model, iOS version, and the steps that triggered the issue. Describe what you expected and what happened. If you include a screenshot, remove any personal information first. Use the in-app **Report an Issue** option to send diagnostic logs privately. Keep account details, health information, purchase receipts, and diagnostic logs out of public issues.
 
@@ -18,7 +18,7 @@ When reporting a problem, include your app version, iPhone model, iOS version, a
 
 ## 简体中文
 
-如果 Yu AI Music 遇到问题，请在[支持仓库提交 Issue](https://github.com/fangSmart120/solid-octo-fiesta-notice/issues)。Issue 是公开的。
+如果 Yu AI Music 遇到问题，请发邮件至 [tzr0125@fangyubrain.com](mailto:tzr0125@fangyubrain.com)。账户、付款或隐私请求请通过邮件联系我们。一般故障或功能建议也可在[公开支持仓库提交 Issue](https://github.com/fangSmart120/solid-octo-fiesta-notice/issues)。
 
 反馈时请注明 App 版本、iPhone 型号、iOS 版本和复现步骤，并描述预期结果及实际情况。截图请先遮盖个人信息。需要提交诊断日志时，可使用 App 内的**上报错误**功能私下发送。请勿在公开 Issue 中发布账号信息、健康信息、购买收据或诊断日志。
 
